@@ -1,4 +1,4 @@
-# 👋 Selam, ben rushcik. Kod yazarken öğreniyorum.
+# 👋 Selam, ben rushcik. Keyfime göre yaşıyorum.
 
 ![C#, C++, Java, JavaScript ve Node.js](https://skillicons.dev/icons?i=cs,cpp,java,js,nodejs&theme=dark)
 
