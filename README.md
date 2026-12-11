@@ -7,4 +7,4 @@ Windows için küçük masaüstü araçları geliştiriyorum. C# ve PowerShell i
 ### Öne çıkan proje
 
 **[AnyDesk Ayar Sıfırlama](https://github.com/rushcuk/anydesk-reset)**  
-AnyDesk’in yerel ayar klasörünü onayla Geri Dönüşüm Kutusu’na taşıyan koyu temalı Windows aracı.
+AnyDesk’in yerel ayar klasörünü onayla Geri Dönüşüm Kutusu’na taşıyan Windows aracı.
