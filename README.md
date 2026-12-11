@@ -1,17 +1,9 @@
-# Selam, ben rushcik
+# Selam, ben rushcik 👋
 
-Bilgisayar başında sık sık yaptığım bir iş varsa onu kolaylaştırmanın yolunu arıyorum. Bazen bundan küçük bir Windows uygulaması çıkıyor. Bazen de sırf eğlencesine bir şey yapıyorum. Aşağıdaki üç kapı gibi.
+Kendi bilgisayarımda kullanacağım küçük araçlar yazmayı seviyorum. Genelde bir klasörü tekrar tekrar açarken ya da aynı ayarı birkaç kez değiştirirken aklıma bir proje geliyor.
 
-### Programlama dilleri
+[AnyDesk Ayar Sıfırlama](https://github.com/rushcuk/anydesk-reset) böyle bir araç. Yerel ayar klasörünü bulup yolunu gösteriyor, onayımla Geri Dönüşüm Kutusu’na taşıyor.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-B54713?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
+### Kullandığım teknolojiler
 
-JavaScript projelerimde kullandığım çalışma ortamı
-
-![Node.js](https://img.shields.io/badge/Node.js-317433?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### 🚪 Mini oyun · Çıkış kapısını bul
-
-Üç kapıdan yalnızca biri çıkışa açılıyor. **Tabelalardan da yalnızca biri doğru.** Hangi kapıyı seçersin?
-
-| Kapı | Tabela |
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-B54713?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222) ![Node.js](https://img.shields.io/badge/Node.js-317433?style=flat-square&logo=nodedotjs&logoColor=white)
