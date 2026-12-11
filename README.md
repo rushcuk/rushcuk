@@ -1,4 +1,4 @@
-# Selam, ben rushcuk 👋
+# Selam, ben rushcik
 
 Windows için küçük masaüstü araçları geliştiriyorum. C# ve PowerShell ile günlük işleri birkaç adıma indiren projeler üzerinde çalışıyorum.
 
